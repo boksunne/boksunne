@@ -525,3 +525,16 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .flowlist li:not(:last-child)::after { top: auto; bottom: 2px; left: 16px; right: auto; transform: rotate(135deg); }
   .flowlist li div { padding-top: 8px; }
 }
+
+/* steps: small arrows between cards */
+.steps { gap: 22px; }
+.step { position: relative; }
+.step:not(:last-child)::after {
+  content: ""; position: absolute; z-index: 2; top: 50%; right: -18px; width: 14px; height: 14px; margin-top: -7px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a6dc2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+@media (max-width: 1023px) { .step:not(:last-child)::after { display: none; } }
+@media (max-width: 599px) {
+  .steps { gap: 22px; }
+  .step:not(:last-child)::after { display: block; top: auto; bottom: -18px; right: auto; left: 50%; margin: 0 0 0 -7px; transform: rotate(90deg); }
+}
