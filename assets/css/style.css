@@ -484,3 +484,4 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .hero__channels { border-top-color: #e2e8f6; }
 .hero__channels i.new { background: var(--accent); }
 .hm { box-shadow: 0 20px 40px -24px rgba(16, 41, 78, .45); }
+.cta { background: #f3f6fd; }
