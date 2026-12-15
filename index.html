@@ -14,12 +14,12 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
 </head>
 <body>
   <header class="header">
     <div class="header__bar">
-      <a href="#top" class="header__logo" aria-label="복순네 홈"><img src="assets/img/logo-ink.png?v=2" alt="BOKSUNNE"></a>
+      <a href="#top" class="header__logo" aria-label="주식회사 복순네 홈"><img src="assets/img/logo-ink.png?v=2" alt="BOKSUNNE"><span>주식회사 복순네</span></a>
       <nav class="gnb" aria-label="주요 메뉴">
         <a href="#about">회사소개</a>
         <a href="#strengths">경쟁력</a>
@@ -49,46 +49,26 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container hero__inner">
-        <p class="badge" data-reveal>식품 유통 · 전략적 소싱 · 홈쇼핑 입점 제안</p>
-        <h1 class="hero__title" data-reveal>경쟁력 있는 상품,<br>함께 만드는 더 큰 성과</h1>
-        <p class="hero__desc" data-reveal>복순네는 식품 제조사와 판매사 사이에서 상품과 거래 기회를 연결합니다. <br class="pc">상품 소싱부터 품질 개선, 공급조건 협의, 판매 채널 입점까지 함께합니다.</p>
-        <div class="hero__actions" data-reveal>
-          <a href="#contact" class="btn btn--dark">입점·제휴 문의 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a href="#about" class="btn btn--light">회사소개 보기</a>
-        </div>
-        <p class="hero__note" data-reveal>상담 010-2595-1469 · bokbok.corp@gmail.com</p>
-
-        <div class="snapshot" data-reveal>
-          <div class="snapshot__top">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span>BOKSUNNE · 유통 파트너십 개요</span>
+        <div class="hero__text">
+          <p class="hero__kicker" data-reveal><span></span>식품 유통 · 전략적 소싱 · 홈쇼핑 입점 제안</p>
+          <h1 class="hero__title" data-reveal>경쟁력 있는 상품,<br><em>함께 만드는</em><br>더 큰 성과</h1>
+          <p class="hero__desc" data-reveal>복순네는 식품 제조사와 판매사 사이에서 상품과 거래 기회를 연결합니다. 상품 소싱부터 품질 개선, 공급조건 협의, 판매 채널 입점까지 함께합니다.</p>
+          <div class="hero__actions" data-reveal>
+            <a href="#contact" class="btn btn--dark">입점·제휴 문의 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#about" class="btn btn--light">회사소개 보기</a>
           </div>
-          <div class="snapshot__body">
-            <div class="snapshot__col">
-              <p class="snapshot__label">사업 구조</p>
-              <div class="mini-flow">
-                <span>제조사</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                <span class="is-core">복순네</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                <span>판매사</span>
-              </div>
-              <p class="snapshot__label">판매 채널</p>
-              <ul class="channels">
-                <li><b>네이버 스마트스토어</b><span class="st st--on">운영 중</span></li>
-                <li><b>카카오톡 스토어</b><span class="st st--on">운영 중</span></li>
-                <li><b>홈쇼핑</b><span class="st st--new">입점 제안 진행</span></li>
-              </ul>
-            </div>
-            <div class="snapshot__col">
-              <p class="snapshot__label">주요 상품군</p>
-              <div class="cat-grid">
-                <figure><img src="assets/img/pf-soup.webp?v=2" alt=""></figure>
-                <figure><img src="assets/img/pf-seafood.webp?v=2" alt=""></figure>
-                <figure><img src="assets/img/pf-snack.webp?v=2" alt=""></figure>
-                <figure><img src="assets/img/pf-meat.webp?v=2" alt=""></figure>
-              </div>
-            </div>
+          <ul class="hero__channels" data-reveal>
+            <li><i class="on"></i>네이버 스마트스토어 운영 중</li>
+            <li><i class="on"></i>카카오톡 스토어 운영 중</li>
+            <li><i class="new"></i>홈쇼핑 입점 제안 진행</li>
+          </ul>
+        </div>
+        <div class="hero__media" data-reveal>
+          <figure class="hm hm--tall"><img src="assets/img/pf-soup.webp?v=2" alt="국·탕·전골 한 상"></figure>
+          <figure class="hm"><img src="assets/img/g-gopchang.webp?v=2" alt="곱창전골"></figure>
+          <figure class="hm"><img src="assets/img/hs-season.webp?v=2" alt="과메기 건조 현장"></figure>
+          <div class="hero__flow" aria-label="사업 구조">
+            <span>제조사</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><b>복순네</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>판매사</span>
           </div>
         </div>
       </div>
