@@ -14,7 +14,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 <body>
   <header class="header">
@@ -404,17 +404,23 @@
     </section>
 
     <!-- SUPPLIER RECRUIT -->
-    <section class="recruit-wrap">
+    <section class="supply" id="supply">
       <div class="container">
-        <div class="recruit" data-reveal>
-          <div>
-            <p class="eyebrow">함께할 산지를 찾습니다</p>
-            <h2 class="recruit__title">산지 공급처 모집</h2>
-            <p class="recruit__desc">좋은 물건을 기르고 거두는 산지를 찾습니다. 공급처는 폰으로 발주 확인·명세표·정산을 봅니다.</p>
-          </div>
-          <div class="recruit__actions">
-            <a href="tel:01025951469" class="btn btn--light">공급처 문의 전화</a>
-            <a href="mailto:bokbok.corp@gmail.com?subject=%5B%EB%B3%B5%EC%88%9C%EB%84%A4%5D%20%EC%82%B0%EC%A7%80%20%EA%B3%B5%EA%B8%89%EC%B2%98%20%EB%AC%B8%EC%9D%98" class="btn btn--light">이메일 문의</a>
+        <div class="supply__box" data-reveal>
+          <figure class="supply__media"><img src="assets/img/g-pear.webp?v=2" alt="선별 포장한 배" loading="lazy"><img src="assets/img/hs-season.webp?v=2" alt="과메기 건조 현장" loading="lazy"></figure>
+          <div class="supply__body">
+            <p class="supply__kicker">산지 · 제조사 파트너 모집</p>
+            <h2 class="supply__title">좋은 원물을 가진<br>산지와 제조사를 기다립니다</h2>
+            <p class="supply__desc">직접 키우고 만든 상품에 새로운 판로가 필요하다면 복순네와 이야기해 보세요. 상품 검토부터 판매 채널 연결까지 함께합니다.</p>
+            <ul class="supply__points">
+              <li><span><svg viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></span><div><b>판로 연결</b><p>온라인·홈쇼핑·B2B 거래처까지</p></div></li>
+              <li><span><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><b>상품 검토·구성 제안</b><p>채널에 맞는 규격과 구성</p></div></li>
+              <li><span><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h4"/></svg></span><div><b>발주부터 정산까지</b><p>거래 흐름을 함께 관리</p></div></li>
+            </ul>
+            <div class="supply__actions">
+              <a href="tel:01025951469" class="btn btn--accent">산지·공급처 상담 010-2595-1469</a>
+              <a href="mailto:bokbok.corp@gmail.com?subject=%5B%EB%B3%B5%EC%88%9C%EB%84%A4%5D%20%EC%82%B0%EC%A7%80%C2%B7%EA%B3%B5%EA%B8%89%EC%B2%98%20%EC%A0%9C%ED%9C%B4%20%EB%AC%B8%EC%9D%98" class="btn btn--ghost">이메일 문의</a>
+            </div>
           </div>
         </div>
       </div>
@@ -448,6 +454,7 @@
             <li>품질·공급·물류 조건 사전 검토</li>
             <li>홈쇼핑·온라인 채널 맞춤 구성 제안</li>
           </ul>
+          <a href="tel:01025951469" class="btn btn--dark btn--block">전화 상담 010-2595-1469 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a href="mailto:bokbok.corp@gmail.com?subject=%5B%EB%B3%B5%EC%88%9C%EB%84%A4%5D%20%EC%9E%85%EC%A0%90%C2%B7%EC%A0%9C%ED%9C%B4%20%EB%AC%B8%EC%9D%98" class="btn btn--light btn--block">이메일로 문의하기</a>
           <div class="contact-card__qr">
             <img src="assets/img/qr-store.png?v=2" alt="복순네밥상 스토어 QR 코드" width="64" height="64">

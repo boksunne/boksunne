@@ -430,3 +430,30 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .header__logo span { padding-left: 12px; border-left: 1px solid var(--line); font-size: 14px; font-weight: 700; color: var(--heading); letter-spacing: -0.01em; white-space: nowrap; }
 @media (max-width: 1180px) and (min-width: 1024px) { .gnb a { padding: 8px 10px; } }
 @media (max-width: 359px) { .header__logo span { display: none; } }
+
+/* ---------- Supplier recruit (v2) ---------- */
+.supply { padding: 0 0 112px; }
+.supply__box { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); border-radius: 28px; overflow: hidden; background: #1f2a24; color: #e8ede9; }
+.supply__media { display: grid; grid-template-rows: 1fr 1fr; gap: 4px; min-height: 100%; }
+.supply__media img { width: 100%; height: 100%; object-fit: cover; }
+.supply__body { padding: 48px 48px 44px; }
+.supply__kicker { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(214, 233, 160, .14); color: #cfe39a; font-size: 13px; font-weight: 700; }
+.supply__title { margin-top: 18px; font-size: clamp(26px, 2.8vw, 34px); font-weight: 700; line-height: 1.3; letter-spacing: -0.03em; color: #fff; }
+.supply__desc { margin-top: 14px; font-size: 15px; color: #b9c4bd; max-width: 520px; }
+.supply__points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.supply__points li { padding: 16px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); }
+.supply__points span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(214,233,160,.16); color: #cfe39a; font-size: 18px; }
+.supply__points b { display: block; margin-top: 12px; font-size: 15px; color: #fff; }
+.supply__points p { margin-top: 2px; font-size: 13px; color: #a7b3ab; }
+.supply__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.btn--accent { background: #d6e9a0; color: #1f2a24; }
+.btn--accent:hover { background: #c6dd86; }
+.btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.3); }
+.btn--ghost:hover { background: rgba(255,255,255,.08); }
+@media (max-width: 899px) {
+  .supply__box { grid-template-columns: 1fr; }
+  .supply__media { grid-template-rows: none; grid-template-columns: 1fr 1fr; height: 200px; }
+  .supply__body { padding: 32px 24px; }
+  .supply__points { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) { .supply { padding-bottom: 80px; } .supply__actions .btn { flex: 1 1 100%; } }
