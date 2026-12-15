@@ -500,3 +500,4 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .btn--accent:hover { background: #2a2a31; }
 .btn--ghost { background: #fff; color: var(--heading); border-color: var(--line); }
 .btn--ghost:hover { background: var(--soft); }
+.hero__channels i.kakao { background: #fae100; box-shadow: 0 0 0 1px rgba(60,30,30,.12); }
