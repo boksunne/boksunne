@@ -551,3 +551,14 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .fab__top span { font-size: 10px; font-weight: 700; line-height: 1; }
 .fab__kakao:hover, .fab__top.is-show:hover { transform: translateY(-2px); }
 @media (max-width: 599px) { .fab { right: 14px; bottom: 16px; } .fab__kakao { width: 54px; height: 54px; } .fab__top { width: 44px; height: 44px; } }
+/* fab v2: pill kakao, bare TOP */
+.fab { align-items: flex-end; }
+.fab__kakao { display: inline-flex; align-items: center; gap: 8px; width: auto; height: 52px; padding: 0 22px 0 18px; border-radius: 999px; }
+.fab__kakao svg { width: 22px; height: 22px; }
+.fab__kakao span { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
+.fab__top { width: auto; height: auto; padding: 6px 10px; margin-right: 22px; background: none; border: 0; box-shadow: none; border-radius: 0; color: var(--heading); }
+.fab__top svg { font-size: 18px; }
+.fab__top span { font-size: 11px; letter-spacing: .04em; }
+@media (max-width: 599px) { .fab__kakao { width: auto; height: 46px; padding: 0 16px 0 14px; } .fab__kakao span { font-size: 14px; } .fab__top { width: auto; height: auto; margin-right: 14px; } }
+.fab { align-items: center; }
+.fab__top { margin-right: 0 !important; }
