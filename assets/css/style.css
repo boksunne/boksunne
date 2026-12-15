@@ -506,3 +506,22 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .contact-card__qr span { flex: 1; }
 .contact-card__logo { width: 56px !important; height: 56px !important; flex: none; }
 @media (max-width: 599px) { .brand-mark img { width: 72px; height: 72px; border-radius: 16px; } }
+
+/* flowlist: connected timeline */
+.flowlist { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0 12px; margin-top: 32px; counter-reset: none; }
+.flowlist li { position: relative; flex-direction: column; gap: 14px; padding: 0; border-top: 0; }
+.flowlist li > span { position: relative; z-index: 1; width: 44px; height: 44px; font-size: 13px; background: #fff; border: 2px solid var(--accent); color: var(--accent); }
+.flowlist li:first-child > span { background: var(--accent); color: #fff; }
+.flowlist li:not(:last-child)::before { content: ""; position: absolute; top: 21px; left: 52px; right: -4px; height: 2px; background: linear-gradient(90deg, var(--accent) 0 60%, rgba(10,109,194,.25)); }
+.flowlist li:not(:last-child)::after { content: ""; position: absolute; top: 16px; right: -6px; width: 8px; height: 8px; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: rotate(45deg); opacity: .6; }
+.flowlist li div { padding-right: 8px; }
+.flowlist b { display: block; margin-bottom: 2px; }
+@media (max-width: 899px) {
+  .flowlist { grid-template-columns: 1fr; gap: 0; }
+  .flowlist li { flex-direction: row; gap: 16px; padding-bottom: 26px; }
+  .flowlist li:last-child { padding-bottom: 0; }
+  .flowlist li > span { width: 40px; height: 40px; }
+  .flowlist li:not(:last-child)::before { top: 44px; bottom: 4px; left: 19px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--accent) 0 60%, rgba(10,109,194,.25)); }
+  .flowlist li:not(:last-child)::after { top: auto; bottom: 2px; left: 16px; right: auto; transform: rotate(135deg); }
+  .flowlist li div { padding-top: 8px; }
+}
