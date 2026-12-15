@@ -538,3 +538,16 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .steps { gap: 22px; }
   .step:not(:last-child)::after { display: block; top: auto; bottom: -18px; right: auto; left: 50%; margin: 0 0 0 -7px; transform: rotate(90deg); }
 }
+
+/* ---------- Floating buttons ---------- */
+.fab { position: fixed; right: 20px; bottom: 24px; z-index: 90; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.fab__kakao, .fab__top { display: grid; place-items: center; align-content: center; gap: 1px; width: 58px; height: 58px; border-radius: 50%; border: 0; cursor: pointer; box-shadow: 0 8px 22px -8px rgba(16,24,40,.35); transition: transform .2s, opacity .25s, visibility .25s; }
+.fab__kakao { background: #fae100; color: #3c1e1e; }
+.fab__kakao svg { width: 26px; height: 26px; fill: #3c1e1e; stroke: none; }
+.fab__kakao span { font-size: 9.5px; font-weight: 700; letter-spacing: -0.04em; line-height: 1.1; }
+.fab__top { width: 48px; height: 48px; background: #fff; color: var(--heading); border: 1px solid var(--line); opacity: 0; visibility: hidden; transform: translateY(8px); }
+.fab__top.is-show { opacity: 1; visibility: visible; transform: none; }
+.fab__top svg { font-size: 16px; }
+.fab__top span { font-size: 10px; font-weight: 700; line-height: 1; }
+.fab__kakao:hover, .fab__top.is-show:hover { transform: translateY(-2px); }
+@media (max-width: 599px) { .fab { right: 14px; bottom: 16px; } .fab__kakao { width: 54px; height: 54px; } .fab__top { width: 44px; height: 44px; } }

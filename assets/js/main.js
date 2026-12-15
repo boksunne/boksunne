@@ -20,6 +20,14 @@
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* Floating TOP button */
+  const topBtn = $('.fab__top');
+  if (topBtn) {
+    const toggleTop = () => topBtn.classList.toggle('is-show', scrollY > 400);
+    addEventListener('scroll', toggleTop, { passive: true }); toggleTop();
+    topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+  }
+
   /* Mobile menu */
   const burger = $('.burger');
   const setMenu = open => {
