@@ -361,3 +361,21 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 @keyframes marquee { to { transform: translateX(calc(-50% - 8px)); } }
 @media (max-width: 599px) { .marquee { padding: 36px 0; } .marquee figure { width: 220px; } }
 @media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } .marquee { overflow-x: auto; } }
+
+/* ---------- Supplier recruit ---------- */
+.recruit-wrap { padding: 0 0 96px; }
+.recruit { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 36px 40px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: linear-gradient(120deg, #f4f6fe 0%, #f6f3fd 100%); }
+.recruit .eyebrow { margin-bottom: 10px; }
+.recruit__title { font-size: clamp(22px, 2.4vw, 26px); font-weight: 700; color: var(--heading); letter-spacing: -0.02em; }
+.recruit__desc { margin-top: 14px; font-size: 15px; color: var(--text); }
+.recruit__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 767px) { .recruit-wrap { padding-bottom: 64px; } .recruit { padding: 26px 22px; } .recruit__actions { width: 100%; } .recruit__actions .btn { flex: 1; justify-content: center; } }
+
+/* merged company + contact */
+.cta__text .eyebrow { margin-bottom: 12px; }
+.cta__table { margin-top: 28px; }
+.cta__table > div { grid-template-columns: 110px 1fr; padding: 13px 4px; }
+.cta__table a { color: var(--heading); font-weight: 600; }
+.cta__table a:hover { color: var(--accent); }
+.cta__inner { align-items: start; }
+.cta__sub { margin-top: 6px; font-size: 14px; color: var(--muted); }

@@ -14,7 +14,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=4">
 </head>
 <body>
   <header class="header">
@@ -423,60 +423,57 @@
       </div>
     </section>
 
-    <!-- OVERVIEW + CONTACT -->
-    <section class="section section--soft" id="overview">
-      <div class="container info">
-        <div data-reveal>
-          <div class="head">
-            <p class="eyebrow">기업 일반현황</p>
-            <h2 class="title">주식회사 복순네</h2>
+    <!-- SUPPLIER RECRUIT -->
+    <section class="recruit-wrap">
+      <div class="container">
+        <div class="recruit" data-reveal>
+          <div>
+            <p class="eyebrow">함께할 산지를 찾습니다</p>
+            <h2 class="recruit__title">산지 공급처 모집</h2>
+            <p class="recruit__desc">좋은 물건을 기르고 거두는 산지를 찾습니다. 공급처는 폰으로 발주 확인·명세표·정산을 봅니다.</p>
           </div>
-          <dl class="table">
+          <div class="recruit__actions">
+            <a href="tel:01025951469" class="btn btn--light">공급처 문의 전화</a>
+            <a href="mailto:bokbok.corp@gmail.com?subject=%5B%EB%B3%B5%EC%88%9C%EB%84%A4%5D%20%EC%82%B0%EC%A7%80%20%EA%B3%B5%EA%B8%89%EC%B2%98%20%EB%AC%B8%EC%9D%98" class="btn btn--light">이메일 문의</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY + CONTACT (merged) -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text" data-reveal>
+          <p class="eyebrow">기업 일반현황 · 문의</p>
+          <h2>좋은 상품,<br>더 넓은 시장으로</h2>
+          <p>주식회사 복순네는 유통 파트너와 함께 새로운 판매 기회를 만들어가겠습니다.</p>
+          <dl class="table cta__table">
             <div><dt>회사명</dt><dd>주식회사 복순네</dd></div>
             <div><dt>운영 브랜드</dt><dd>복순네밥상</dd></div>
             <div><dt>대표자</dt><dd>김복순</dd></div>
             <div><dt>사업장 주소</dt><dd>부산광역시 기장군 기장읍 차성로365번길 30</dd></div>
             <div><dt>주요 사업</dt><dd>식품 도매·중개 / 유통 컨설팅 / 온라인 소매</dd></div>
+            <div><dt>전화</dt><dd><a href="tel:01025951469">010-2595-1469</a></dd></div>
+            <div><dt>이메일</dt><dd><a href="mailto:bokbok.corp@gmail.com">bokbok.corp@gmail.com</a></dd></div>
             <div><dt>온라인 채널</dt><dd><a href="https://smartstore.naver.com/bokbok_table" target="_blank" rel="noopener">smartstore.naver.com/bokbok_table</a><br><a href="https://store.kakao.com/boktable" target="_blank" rel="noopener">store.kakao.com/boktable</a></dd></div>
           </dl>
-        </div>
-        <aside class="contact-card" data-reveal>
-          <span class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
-          <h3>입점·제휴 상담</h3>
-          <p>상품 제안, 공급조건, 채널 입점까지 담당자가 직접 안내드립니다.</p>
-          <a href="tel:01025951469" class="btn btn--light btn--block">전화 상담 010-2595-1469</a>
-          <a href="mailto:bokbok.corp@gmail.com" class="btn btn--light btn--block">이메일 문의</a>
-          <div class="contact-card__qr">
-            <img src="assets/img/qr-store.png?v=2" alt="복순네밥상 스토어 QR 코드" width="64" height="64">
-            <span>QR로 복순네밥상<br>스토어 방문하기</span>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta" id="contact">
-      <div class="container cta__inner">
-        <div class="cta__text" data-reveal>
-          <h2>좋은 상품,<br>더 넓은 시장으로</h2>
-          <p>복순네는 유통 파트너와 함께 새로운 판매 기회를 만들어가겠습니다.</p>
-          <ul class="cta__contact">
-            <li><span>전화</span><a href="tel:01025951469">010-2595-1469</a></li>
-            <li><span>이메일</span><a href="mailto:bokbok.corp@gmail.com">bokbok.corp@gmail.com</a></li>
-            <li><span>주소</span>부산광역시 기장군 기장읍 차성로365번길 30</li>
-          </ul>
         </div>
         <div class="cta__card" data-reveal>
           <span class="tag">입점·제휴 문의</span>
           <h3>상품 제안부터 입점까지</h3>
+          <p class="cta__sub">상품 제안, 공급조건, 채널 입점까지 담당자가 직접 안내드립니다.</p>
           <ul class="checks">
             <li>시장·채널 특성에 맞춘 상품 검토</li>
             <li>공급가·판매조건 협의</li>
             <li>품질·공급·물류 조건 사전 검토</li>
             <li>홈쇼핑·온라인 채널 맞춤 구성 제안</li>
           </ul>
-          <a href="tel:01025951469" class="btn btn--dark btn--block">전화 상담하기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="tel:01025951469" class="btn btn--dark btn--block">전화 상담 010-2595-1469 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a href="mailto:bokbok.corp@gmail.com?subject=%5B%EB%B3%B5%EC%88%9C%EB%84%A4%5D%20%EC%9E%85%EC%A0%90%C2%B7%EC%A0%9C%ED%9C%B4%20%EB%AC%B8%EC%9D%98" class="btn btn--light btn--block">이메일로 문의하기</a>
+          <div class="contact-card__qr">
+            <img src="assets/img/qr-store.png?v=2" alt="복순네밥상 스토어 QR 코드" width="64" height="64">
+            <span>QR로 복순네밥상<br>스토어 방문하기</span>
+          </div>
         </div>
       </div>
     </section>
