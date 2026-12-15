@@ -475,3 +475,12 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .supply__body { grid-template-columns: 1fr; padding: 36px 24px; }
   .supply__points { grid-column: 1; grid-row: auto; }
 }
+/* hero: blue tone */
+.hero { background: linear-gradient(180deg, #f3f6fd 0%, #f8faff 100%); }
+.hero::before { background: radial-gradient(closest-side, rgba(150, 178, 245, .35), transparent); }
+.hero__kicker { color: var(--accent); }
+.hero__kicker span { background: var(--accent); }
+.hero__title em { color: var(--accent); }
+.hero__channels { border-top-color: #e2e8f6; }
+.hero__channels i.new { background: var(--accent); }
+.hm { box-shadow: 0 20px 40px -24px rgba(16, 41, 78, .45); }
