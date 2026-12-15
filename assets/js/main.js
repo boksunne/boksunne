@@ -69,8 +69,8 @@
     nums.forEach(el => (el.textContent = (+el.dataset.count).toLocaleString('ko-KR')));
   } else {
     const nio = new IntersectionObserver(entries => entries.forEach(en => {
-      if (!en.isIntersecting) return;
-      run(en.target); nio.unobserve(en.target);
+      if (en.isIntersecting) { if (!en.target._on) { en.target._on = true; run(en.target); } }
+      else { en.target._on = false; en.target.textContent = '0'; }
     }), { threshold: 0.6 });
     nums.forEach(el => nio.observe(el));
   }
@@ -83,11 +83,7 @@
     if (sibs.length > 1) el.style.setProperty('--d', Math.min(sibs.indexOf(el), 5) * 0.06 + 's');
   });
   const io = new IntersectionObserver(entries => {
-    entries.forEach(en => {
-      if (!en.isIntersecting) return;
-      en.target.classList.add('is-in');
-      io.unobserve(en.target);
-    });
-  }, { rootMargin: '0px 0px -8% 0px' });
+    entries.forEach(en => en.target.classList.toggle('is-in', en.isIntersecting));
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
   els.forEach(el => io.observe(el));
 })();
