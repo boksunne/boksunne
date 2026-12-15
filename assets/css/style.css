@@ -562,3 +562,5 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 @media (max-width: 599px) { .fab__kakao { width: auto; height: 46px; padding: 0 16px 0 14px; } .fab__kakao span { font-size: 14px; } .fab__top { width: auto; height: auto; margin-right: 14px; } }
 .fab { align-items: center; }
 .fab__top { margin-right: 0 !important; }
+.contact-card__qr { justify-content: center; }
+.contact-card__qr span { flex: none; }
