@@ -54,6 +54,27 @@
     });
   });
 
+  /* Count-up numbers when stats scroll into view */
+  const nums = $$('[data-count]');
+  const run = el => {
+    const end = +el.dataset.count, dur = 1800, t0 = performance.now();
+    const step = now => {
+      const p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
+      el.textContent = Math.round(end * e).toLocaleString('ko-KR');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    nums.forEach(el => (el.textContent = (+el.dataset.count).toLocaleString('ko-KR')));
+  } else {
+    const nio = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      run(en.target); nio.unobserve(en.target);
+    }), { threshold: 0.6 });
+    nums.forEach(el => nio.observe(el));
+  }
+
   /* Subtle fade-up on enter; siblings in a grid get a short stagger */
   const els = $$('[data-reveal]');
   if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('is-in')); return; }
