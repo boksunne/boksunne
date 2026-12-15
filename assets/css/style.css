@@ -487,3 +487,16 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 .cta { background: #f3f6fd; }
 /* point color: ocean blue */
 :root { --accent: #0a6dc2; --accent-soft: #e7f2fb; }
+/* supply: light solid */
+.supply__box { background: #eaf3fb; color: var(--text); border: 1px solid #d9e8f6; }
+.supply__kicker { background: #fff; color: var(--accent); }
+.supply__title { color: var(--heading); }
+.supply__desc { color: var(--muted); }
+.supply__points li { background: #fff; border-color: #dce9f5; }
+.supply__points span { background: var(--accent-soft); color: var(--accent); }
+.supply__points b { color: var(--heading); }
+.supply__points p { color: var(--muted); }
+.btn--accent { background: var(--heading); color: #fff; }
+.btn--accent:hover { background: #2a2a31; }
+.btn--ghost { background: #fff; color: var(--heading); border-color: var(--line); }
+.btn--ghost:hover { background: var(--soft); }
